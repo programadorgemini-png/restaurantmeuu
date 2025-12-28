@@ -1,0 +1,7 @@
+{
+  "name": "Vitaly - Seu Guia de Transformação",
+  "description": "Um aplicativo de emagrecimento moderno focado em psicologia comportamental, metas diárias e progresso visual, desenhado para uma experiência mobile-first impecável.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
